@@ -27,6 +27,9 @@ creator, and never use their footage or audio.
 **Before naming a product, identify it with `PRODUCT-ID.md`** (a tell per product, from the live catalogue).
 If the tell is not visible or two products fit, ask. Never call a lit wooden line "NixLine" by default.
 
+**Handoff to the Social tab (owner, 8 Dec 2026, standing):** every finished asset goes into a new version of the
+Drive doc `NW-OS-HANDOFF-<date>-viral-reel-to-social-v<N>` the same day. The steps are in `handoff/README.md`.
+
 `brand.md` holds who we are, the offer and the never-list. Motion skills are installed in
 `.claude/skills/` at the repo root:
 - HyperFrames: the HTML-to-video renderer. Start with `/hyperframes`.
